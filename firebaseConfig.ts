@@ -2,7 +2,7 @@
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
-// TODO: FIX THIS FUCKING THING
+
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 
@@ -10,12 +10,12 @@ import { getFirestore } from "firebase/firestore";
 // THIS IS JUST TO MAKE THE EXAMPLE EASY TO WORK WITH. see the hw for more info.
 // DON'T DO THIS FOR THE FINAL PROJECT. USE .env file for the final project (also for your technical assessment)
 const firebaseConfig = {
-  apiKey: "AIzaSyCAUlGaFiOxcF7uRgPGiyt8tf809FMeqgM",
-  authDomain: "fir-example-f25.firebaseapp.com",
-  projectId: "fir-example-f25",
-  storageBucket: "fir-example-f25.firebasestorage.app",
-  messagingSenderId: "907343852635",
-  appId: "1:907343852635:web:28164fb34f52c5a842fb7e",
+  apiKey: "AIzaSyBi3G3J1NPGpSY0zJYKvTGW2qM62fNyh7k",
+  authDomain: "fir-example-s26.firebaseapp.com",
+  projectId: "fir-example-s26",
+  storageBucket: "fir-example-s26.firebasestorage.app",
+  messagingSenderId: "848029061208",
+  appId: "1:848029061208:web:b8ca3b84a15e5bc823fa2d"
 };
 
 
